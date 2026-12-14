@@ -1,4 +1,4 @@
-# Semester 3 answer keys — Dr. Saurashtra University
+# Semester 3 answer keys 
 
 Five complete question-and-answer books for B.Tech CSE. Each one carries the
 previous-year paper analysis where papers were available, every question answered in full,
